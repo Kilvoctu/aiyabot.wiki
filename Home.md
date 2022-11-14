@@ -1,0 +1,3 @@
+Welcome to the aiyabot wiki!
+
+This wiki is under construction...
