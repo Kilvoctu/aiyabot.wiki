@@ -2,5 +2,6 @@ Welcome to the aiyabot wiki!
 
 This wiki is under construction...
 
+ - [Setting up a Discord bot](https://github.com/Kilvoctu/aiyabot/wiki/Setting-up-a-Discord-bot)
  - [.env settings](https://github.com/Kilvoctu/aiyabot/wiki/.env-Settings)
  - [Model swapping](https://github.com/Kilvoctu/aiyabot/wiki/Model-swapping)
