@@ -19,5 +19,5 @@ Below that section is the "Privileged Gateway Intents" section. I think only "Me
 We are now done on this page, so on the left panel, click "OAuth2" then "URL Generator"  
 ![image](https://user-images.githubusercontent.com/2993060/201788454-59f6d28e-c920-4e41-8393-6ea7990a31f3.png)
 
-Under "Scope", you want to checkmark "bot" and "application.commands". Those should gfive the bot all the minimum requirements it needs (reading/sending messages, adding reactions) without selecting anything from "Bot Permissions".
+Under "Scope", you want to checkmark "bot" and "application.commands". Those should give the bot all the minimum requirements it needs (reading/sending messages, adding reactions) without selecting anything from "Bot Permissions".
 At the bottom, you'll get a generated URL that you can use to invite your bot to servers.
