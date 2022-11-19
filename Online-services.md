@@ -6,7 +6,7 @@ Note that since AIYA normally assumes you have a local install of Web UI, you ma
 
 Google Colab
 ---
-You can use any of the Colab on this list from [A1111 Web UI wiki](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Online-Services), or your favorite Colab.  
+You can use any of the Colab on this list from [A1111 Web UI wiki](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Online-Services), or your favorite Web UI Colab.  
 Make sure `--api` is added to the commandline arguments, as well as  `--share` (and suggested `--gradio-auth username:password`).  
 When your Colab is running, you'll get the share address, something like "https://[random stuff].gradio.app".  
 You can then connect your bot to the gradio URL like normal.
