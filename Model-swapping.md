@@ -11,15 +11,15 @@ This file can be left as-is if not using any model swapping. AIYA will simply ta
 
 If you'd like to add more models/checkpoints, replace the default value and add lines following the header format: "display_name|model_full_name|activator_token"
 
-display_name is anything you want, except "Default".  
-model_full_name is how it would appear in the Web UI.  
-activator_token is any words a model may need to take effect. Can be blank (remember to add | separator at the end).
+ - display_name is anything you want, except "Default".  
+ - model_full_name is how it would appear in the Web UI. This includes folder names, if any.  
+ - activator_token is any words a model may need to take effect. Can be blank (remember to add | separator at the end).
 
 An example may look like:
 ```
 display_name|model_full_name|activator_token
 SD 1.5|v1-5-pruned-emaonly.ckpt [81761151]|
-WD 1.3|wd-v1-3-float32.ckpt [4470c325]|
+WD 1.3|subfolder\wd-v1-3-float32.ckpt [4470c325]|
 MoDi 1|moDi-v1-pruned.ckpt [ccf3615f]|Modern Disney style
 ```
 
