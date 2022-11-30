@@ -8,7 +8,8 @@ Default||
 ```
 This file can be left as-is if not using any model swapping. AIYA will simply take "Default" as whichever current model is loaded into the Web UI.
 
-
+Adding models
+-----
 If you'd like to add more models/checkpoints, replace the default value and add lines following the header format: `display_name|model_full_name|activator_token`
 
  - `display_name` is anything you want, except "Default".  
@@ -29,6 +30,8 @@ Pixel Sprites|publicPrompts-Pixel-Model.ckpt [916ea38c]|pixelsprite style
 Pixel Scenes|publicPrompts-Pixel-Model.ckpt [916ea38c]|16bitscene style
 ```
 
-Note that while AIYA can load any number of models as choices, Discord will only display the first 25 choices. If you're going over 25, consider a good display_name naming format so models not initially displayed don't get lost in the list.
+Notes
+-----
+While AIYA can load any number of models as choices, Discord will only display the first 25 choices. If you're going over 25, consider a good display_name naming format so models not initially displayed don't get lost in the list.
 
 In the Web UI, there is a setting named "Checkpoints to cache in RAM". If you have enough RAM, this value can be increased to speed up swapping.
