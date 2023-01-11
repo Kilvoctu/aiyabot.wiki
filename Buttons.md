@@ -10,7 +10,7 @@ The 🖋️ contains 4 fields to edit various aspects of your output image. All 
 
 If you want to change any of these parameters, just change what's after the `:`.  
 So if you got `steps:20` and want to do 50 steps, then change that line to `steps:50`.  
-If an invalid value is given on any of these extended edit, AIYA will send you a reminder of what values can be used and allow you to try again. This can be useful, for example, if you need a reminder of what data models are available.
+If an invalid value is given on any of these lines, AIYA will send you a reminder of what values can be used and allow you to try again. This can be useful, for example, if you need a reminder of what data models are available.
 - - `data_model:` _(use the "Display name" of the model)_
 - - `steps:` _(keep this between 0 and server's max steps limit (default 50))_
 - - `width:` _(any multiple of 64, from 192 to 1024)_
