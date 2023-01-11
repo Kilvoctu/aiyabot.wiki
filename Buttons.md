@@ -22,6 +22,8 @@ If an invalid value is given on any of these extended edit, AIYA will send you a
 - - `clip_skip:` _(a number from 1 to 12)_
 - - `hypernet:` _(any loaded hypernetwork or `None`)_
 
+Any lines from **Extended edit** can be safely ignored if no changes are desired.
+
 🎲
 ---
 This button simply creates a new image with all the same parameters, but with a new random seed.
