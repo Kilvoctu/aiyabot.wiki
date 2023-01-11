@@ -6,7 +6,7 @@ The 🖋️ contains 4 fields to edit various aspects of your output image. All 
 - **Prompt** - You can change this up or leave it the same. This is the only required field.
 - **Negative prompt** - Same as above, for your negative prompt. This can be left blank to have no negative prompt.
 - **Seed** - Lets you specify a seed to use. If deleting this field or setting something invalid (like letters), the seed will be randomized.
-- **Extended edit** - This is a more advanced editing that allows changing other parameters. It will be pre-populated with what can be changed:
+- **Extended edit** - This is a more advanced editing that allows changing other parameters.
 
 If you want to change any of these parameters, just change what's after the `:`.  
 So if you got `steps:20` and want to do 50 steps, then change that line to `steps:50`.  
