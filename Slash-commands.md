@@ -43,7 +43,7 @@ Tips provides a small glossary of information, accessible through its buttons:
 - About me - A small credit to myself by linking to this repo.
 
 ## /upscale
-This is a simple tool to upscale any existing image. You can feed it an attachment or a URL and resize the image up to 4x. I provide additional Web UI options as follows:
+This is a simple tool to upscale any existing image. You can feed it an attachment or a URL and resize the image up to 4x. Additional Web UI options are provided as follows:
 - upscaler 1 - Select among the list of upscaler models loaded into the Web UI. The default is set to SwinIR_4x, so make sure that one is loaded in (it was made into an optional extension at some point).
 - upscaler 2 - This allows to mix in a secondary upscaler model, if desired.
 - upscaler 2 strength - This affects how much effect the upscaler 2 has (0.0 to 1.0). Setting it to 1.0 will ignore upscaler 1 completely.
