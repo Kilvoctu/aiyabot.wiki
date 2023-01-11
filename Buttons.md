@@ -2,7 +2,7 @@ Currently these appear on the output of each /draw command and lets you perform 
 
 🖋️
 ---
-The 🖋️ contains 4 fields which allows editing various aspects of your output image. All of the fields will be pre-populated with the parameters of the respective image:
+The 🖋️ contains 4 fields to edit various aspects of your output image. All of the fields will be pre-populated with the parameters of the respective image:
 - Prompt - You can change this up or leave it the same. This is the only required field.
 - Negative prompt - Same as above, for your negative prompt. This can be left blank to have no negative prompt.
 - Seed - Lets you specify a seed to use. If deleting this field or setting something invalid (like letters), the seed will be randomized.
