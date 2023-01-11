@@ -9,5 +9,5 @@ This wiki is under construction...
  - [Online services](https://github.com/Kilvoctu/aiyabot/wiki/Online-services)
 
 ### **Using AIYA**
- - Slash commands (soon)
+ - [Slash commands](https://github.com/Kilvoctu/aiyabot/wiki/Slash-commands)
  - [Buttons](https://github.com/Kilvoctu/aiyabot/wiki/Buttons)
