@@ -45,7 +45,7 @@ These are the supported options:
 
 In addition, there is a "current_settings" option for reviewing the server defaults.
 
-There is also a "refresh" option. What this option does is pull any changes to content from the Web UI and update each of AIYA's lists with the content changes. So if you're adding embeddings or hypernetworks or something to your Web UI, you can use this option and not need to restart AIYA. Refresh can also be used after making changes to the models.csv.  
+There is also a "refresh" option. What this option does is pull any changes to content from the Web UI and update each of AIYA's lists with the content changes. So if you're adding embeddings or hypernetworks or something to your Web UI, you can use this option and not need to restart AIYA. Refresh can also be used after making changes to the models.csv. After using refresh, review /settings as defaults may be reset.  
 Note that when adding (or removing) content to the Web UI, you may need to reload or restart the Web UI. This is to update the API for AIYA to read from.
 
 ## /stats
