@@ -13,7 +13,7 @@ Adding models
 If you'd like to add more models/checkpoints, replace the default value and add lines following the header format: `display_name|model_full_name|activator_token`
 
  - `display_name` is anything you want, except "Default".  
- - `model_full_name` is how it would appear in the Web UI. This includes folder names, if any. You may also omit the file extension; just make sure it's a unique name.   
+ - `model_full_name` is how it would appear in the Web UI, minus hash. This includes folder names, if any. You may also omit the file extension; just make sure it's a unique name.   
  - `activator_token` is any words a model may need to take effect. This can be blank, but remember to add a | separator afterward.
 
 An example may look like:
