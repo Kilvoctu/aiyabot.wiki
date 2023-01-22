@@ -22,8 +22,10 @@ The primary command for creating AI art. You'll use this for doing text-to-image
 - **Count** - This will allow generating multiple images at once using the same parameters.
 
 ## /identify
-This command is used for captioning an image. You can provide an image attachment or URL, and AIYA will generate a caption using the Web UI's BLIP model.  
-I'm aware that there is also a deepdanbooru model for captioning. It will be implemented soon™.
+This command is used for captioning an image. You can provide an image attachment or URL, and AIYA will generate a caption.
+There are two options for "phrasing".
+- **Normal** - This uses the CLIP model and will create a standard caption.
+- **Tags** - This uses the deepdanbooru and will give you a description as tags. This could be helpful create prompts on anime-centric models.
 
 ## /settings
 Settings is used to set server defaults for image generations.  
@@ -38,10 +40,11 @@ These are the supported options:
 - **Width**
 - **Height**
 - **Sampling method**
-- **Count**
-- **Maximum count limit**
+- **High-res fix**
 - **CLIP skip**
 - **Hypernetwork**
+- **Count**
+- **Maximum count limit**
 
 In addition, there is a "current_settings" option for reviewing the server defaults.
 
@@ -54,8 +57,9 @@ This is a very simple feature. All stats does is count how many images have been
 ## /tips
 Tips provides a small glossary of information, accessible through its buttons:
 - **Quick tips** - This is a beginner's guide to Web UI's prompting. I wrote this a long, long time ago to help newbies get started with prompting, I've never really updated it.
-- **Styles list** - This provides a list of all the styles loaded into the Web UI, as well as what words they contain. Currently, there is a bug in which it does not display the negative prompts.
 - **Models list** - This provides a list of each model configured into AIYA bot. It shows the display name that's normally shown and used, as well as the name of the model associated with it.
+- **Styles list** - This provides a list of all the styles loaded into the Web UI, as well as what words they contain. Currently, there is a bug in which it does not display the negative prompts.
+- **Hypernets list** - This provides a list of each hypernetwork loaded into the Web UI.
 - **Embeddings list** - This lists each of the embeddings loaded into the Web UI. It's categorized into two columns, so people know which can be used for which models (SD 1.x and SD 2.x)
 - **About me** - A small credit to myself by linking to this repo.
 
