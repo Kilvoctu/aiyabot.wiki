@@ -11,3 +11,8 @@ This wiki is under construction...
 ### **Using AIYA**
  - [Slash commands](https://github.com/Kilvoctu/aiyabot/wiki/Slash-commands)
  - [Buttons](https://github.com/Kilvoctu/aiyabot/wiki/Buttons)
+
+### **Contact**
+AIYA and this repo is maintained by just me.  
+Feedback is preferred in this repo, but I'm also on Discord as Kilvoctu#1238 and can be found in:  
+[![Discord Server](https://discordapp.com/api/guilds/930499730843250783/widget.png?style=banner2)](https://discord.gg/Sx6Spmsgx7)
