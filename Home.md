@@ -16,3 +16,5 @@ This wiki is under construction...
 AIYA and this repo is maintained by just me.  
 Feedback is preferred in this repo, but I'm also on Discord as Kilvoctu#1238 and can be found in:  
 [![Discord Server](https://discordapp.com/api/guilds/930499730843250783/widget.png?style=banner2)](https://discord.gg/Sx6Spmsgx7)
+
+Also, you don't have to, but if you're enjoying AIYA and want to help me eat, you may [donate through Ko-fi.](https://ko-fi.com/kilvoctu)
