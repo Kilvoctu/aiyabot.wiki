@@ -8,7 +8,7 @@ Settings is used to set channel defaults for image generations.
 It's useful for bot maintainers to set different default parameters for different Discord channels, so you can have specific themes/aesthetic per channel.  
 The benefit is for the users to focus on having fun making art, without hassle of setting various parameters frequently.   
 
-All supported options from /draw can be set, except:
+All supported options from the /draw command can be set, except:
 - **Prompt** (see [model swapping](https://github.com/Kilvoctu/aiyabot/wiki/Model-swapping) if you need per model prompts)
 - **Seed**
 - **Init_img**
