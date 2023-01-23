@@ -14,9 +14,9 @@ All supported options from the /draw command can be set, except:
 - **Init_img**
 - **Init_url**
 
-Additional supported options:
-- **Maximum step limit**
-- **Maximum count limit**
+Extra supported options:
+- **Maximum step limit** (this is default to 50)
+- **Maximum count limit** (this is default to 1)
 
 In addition, there is a "**current_settings**" option for reviewing the channel defaults. This option doesn't ever need to be selected; it is set to show by default.
 
