@@ -32,6 +32,7 @@ This button simply creates a new image with all the same parameters, but with a 
 ---
 The 📋 will tell you about the various parameters of the output image.
 It also provides the command for copying, which could be useful, as this is the only button available to all users (the others can only be used by whoever initiated the /draw)
+The fastest way to copy on Discord desktop client is triple-click the field below *Command for copying*, and it'll highly the whole field. On mobile, tap and hold and it'll copy to clipboard.
 
 ❌
 ---
