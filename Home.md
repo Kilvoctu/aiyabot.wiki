@@ -13,3 +13,4 @@ This wiki is under construction...
  - [Buttons](https://github.com/Kilvoctu/aiyabot/wiki/Buttons)
 
 ### **Contact**
+ - [Contact](https://github.com/Kilvoctu/aiyabot/wiki/Contact)
