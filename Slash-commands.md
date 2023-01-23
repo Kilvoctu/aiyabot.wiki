@@ -33,17 +33,17 @@ This is a very simple feature. All stats does is count how many images have been
 ## /tips
 Tips provides a small glossary of information, accessible through its buttons:
 - **Quick tips** - This is a beginner's guide to Web UI's prompting. I wrote this a long, long time ago to help newbies get started with prompting, I've never really updated it.
-- **Models list** - This provides a list of each model configured into AIYA bot. It shows the display name that's normally shown and used, as well as the name of the model associated with it.
-- **Styles list** - This provides a list of all the styles loaded into the Web UI, as well as what words they contain. Currently, there is a bug in which it does not display the negative prompts.
-- **Hypernets list** - This provides a list of each hypernetwork loaded into the Web UI.
-- **Embeddings list** - This lists each of the embeddings loaded into the Web UI. It's categorized into two columns, so people know which can be used for which models (SD 1.x and SD 2.x)
-- **About me** - A small credit to myself by linking to this repo.
+- **Models list** - This provides a list of each model configured into AIYA bot. It shows the display name that's normally shown and used, as well as the name of the model (and shorthash) associated with it.
+- **Styles list** - This provides a list of all the styles that have been configured, as well as what words they contain. Currently, there is a bug in which it does not display the negative prompts..
+- **Hypernets list** - This provides a list of each hypernetwork that has been loaded.
+- **Embeddings list** - This lists each of the embeddings that has been loaded. It's categorized into two columns, so people know which can be used for which models (SD 1.x and SD 2.x). That said, AIYA doesn't know which models themselves are SD 1.x or SD 2.x. Bot maintainers will want to have separate Discord channels for each.
+- **About me** - A small credit to myself by linking to this repo. I try not to beat people over the head with credits.
 
 ## /upscale
-This is a simple tool to upscale any existing image. You can feed it an attachment or a URL and resize the image up to 4x. Additional Web UI options are provided as follows:
-- **upscaler 1** - Select among the list of upscaler models loaded into the Web UI. The default is SwinIR_4x if it's installed into Web UI, otherwise it's ESRGAN_4x.
+This is a simple tool to upscale any existing image. You can feed it an attachment or a URL and resize the image up to 4x. Additional options are provided as follows:
+- **upscaler 1** - Select among the list of upscaler models loaded. The default is SwinIR_4x if it's installed; otherwise, it's ESRGAN_4x.
 - **upscaler 2** - This allows to mix in a secondary upscaler model, if desired.
-- **upscaler 2 strength** - This affects how much effect the upscaler 2 has (0.0 to 1.0). Setting it to 1.0 will ignore upscaler 1 completely.
+- **upscaler 2 strength** - This affects how much effect upscaler 2 has (0.0 to 1.0). Setting it to 1.0 will ignore upscaler 1 completely.
 - **gfpgan**- The effect of the GFPGAN face restoration model. It defaults to 0.0, effectively meaning it's unused. Set to 1.0 for the maximum effect.
 - **codeformer**- Same as above, but for the CodeFormer face restoration model. You may use both models simultaneously.
 - **upscale first** - If set to true, AIYA will upscale the image first, then run the face restoration model. The default is false (restore faces, then upscale).
