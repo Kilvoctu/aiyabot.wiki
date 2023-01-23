@@ -1,4 +1,4 @@
-/settings is a slash command, but its use is mostly setup.
+/settings is one of AIYA's slash commands, but its use is mostly setup.
 
 
 ## /settings
