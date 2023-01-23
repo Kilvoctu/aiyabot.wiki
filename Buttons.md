@@ -16,8 +16,8 @@ If an invalid value is given on any of these lines, AIYA will send you a reminde
 - - `width:` _(any multiple of 64, from 192 to 1024)_
 - - `height:` _(any multiple of 64, from 192 to 1024)_
 - - `guidance_scale:` _(any number, decimals supported)_
-- - `sampler:` _(a valid sampler from Web UI)_
-- - `style:` _(any style loaded into the Web UI (only one can be used at a time...))_
+- - `sampler:` _(any valid supported sampler)_
+- - `style:` _(any style that's set up for use (only one can be used at a time...))_
 - - `facefix:` _(any facefix model or `None`)_
 - - `clip_skip:` _(a number from 1 to 12)_
 - - `hypernet:` _(any loaded hypernetwork or `None`)_
