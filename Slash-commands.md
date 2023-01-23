@@ -17,9 +17,10 @@ The primary command for creating AI art. You'll use this for doing text-to-image
 - **CLIP skip** - Some models perform better with different values of CLIP skip.
 - **Hypernetwork** - This can apply a hypernetwork model that can influence the generated image.
 - **Strength** - Used for init_img/init_url. Higher value = AIYA is allowed more freedom to alter the source image.
-- **Init_img** - This will take an image attachment as a starter point to generate an image.
-- **Init_url** - Same as above, but for a URL containing an image.
+- **Init_img** - This will take an image attachment as a starter point to generate an image. You can drag 'n' drop or upload an image file via this option.
+- **Init_url** - Same as above, but instead this takes a URL address containing an image. This option will override **Init_img**, if you're using both for some reason.
 - **Count** - This will allow generating multiple images at once using the same parameters.
+
 
 ## /identify
 This command is used for captioning an image. You can provide an image attachment or URL, and AIYA will generate a caption.
