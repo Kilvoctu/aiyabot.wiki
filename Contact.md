@@ -3,5 +3,6 @@ Feedback is preferred in this repo, but I'm also on Discord as Kilvoctu#1238 and
 [![Discord Server](https://discordapp.com/api/guilds/930499730843250783/widget.png?style=banner2)](https://discord.gg/Sx6Spmsgx7)  
 A big part of AIYA's past and potential growth is due to feedback.
 
-Also, you don't have to, but if you're enjoying an AIYA bot and want to give back, you may [donate through Ko-fi.](https://ko-fi.com/kilvoctu)  
-I do this for fun, but any donations are appreciated and will help with living expenses.
+Also, you don't have to, but if you're enjoying an AIYA bot and want to give back, you may [donate through Ko-fi.](https://ko-fi.com/kilvoctu) I'll be most grateful.    
+I do this for fun and not expecting anything from it, but I'll put the option out there as donations are appreciated.  
+Donations will help with living expenses.
