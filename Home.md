@@ -7,6 +7,7 @@ This wiki is under construction...
  - [.env settings](https://github.com/Kilvoctu/aiyabot/wiki/.env-Settings)
  - [Model swapping](https://github.com/Kilvoctu/aiyabot/wiki/Model-swapping)
  - [Online services](https://github.com/Kilvoctu/aiyabot/wiki/Online-services)
+ - [/settings command](https://github.com/Kilvoctu/aiyabot/wiki/-settings-command)
 
 ### **Using AIYA**
  - [Slash commands](https://github.com/Kilvoctu/aiyabot/wiki/Slash-commands)
