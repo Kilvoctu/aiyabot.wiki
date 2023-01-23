@@ -20,5 +20,9 @@ Additional supported options:
 
 In addition, there is a "**current_settings**" option for reviewing the channel defaults. This option doesn't ever need to be selected; it is set to show by default.
 
-There is also a "**refresh**" option. What this option does is pull any changes to content from the Web UI and update each of AIYA's lists with the content changes. So if you're adding embeddings or hypernetworks or something to your Web UI, you can use this option and not need to restart AIYA. Refresh can also be used after making changes to the models.csv. After using refresh, review /settings as defaults may be reset.  
+There is also a "**refresh**" option.  
+What this option does is pull any changes to content from the Web UI and update each of AIYA's lists with the content changes. So if you're adding embeddings or hypernetworks or something to your Web UI, you can use this option and not need to restart AIYA.  
+Refresh can also be used after making changes to the models.csv.  
 Note that when adding (or removing) content to the Web UI, you may need to reload or restart the Web UI. This is to update the API for AIYA to read from.
+
+Another note, after using refresh, review /settings as defaults may be reset. This is an extremely rare bug that has happened to me only once. If you're able to replicate the issue, please file a bug report.
