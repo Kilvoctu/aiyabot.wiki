@@ -22,6 +22,7 @@ If an invalid value is given on any of these lines, AIYA will send you a reminde
 - - `facefix:` _(any facefix model or `None`)_
 - - `clip_skip:` _(a number from 1 to 12)_
 - - `hypernet:` _(any loaded hypernetwork or `None`)_
+- - `lora:` _(any loaded LoRA or `None`)_
 
 Any lines from **Extended edit** can be safely ignored if no changes are desired.
 
