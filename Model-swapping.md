@@ -54,6 +54,7 @@ Pixel Scenes|publicPrompts-Pixel-Model.ckpt|16bitscene style
 Notes
 -----
 While AIYA can load any number of models as choices, Discord will only display the first 25 choices. If you're going over 25, consider a good `display_name` naming format so models not initially displayed don't get lost in the list.  
+
 Another caveat with AIYA's ability to bypass Discord's 25 choice limit is the auto-complete. She will only seek starting from the first letters. For example, if you have `Anime` and `Manga` and type `a`, AIYA will only find `Anime` not both. This is another thing to keep in mind when making your names.
 
 In the Web UI, there is a setting named "Checkpoints to cache in RAM". If you have enough RAM, this value can be increased to speed up swapping.
