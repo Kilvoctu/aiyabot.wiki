@@ -16,6 +16,7 @@ The primary command for creating AI art. You'll use this for doing text-to-image
 - **High-res fix** - When creating high-resolution images, sometimes undesired results appear (like duplicated anatomy). This tries to fix that by generating the image at a lower resolution (less prone to issues), then upscaling it. The options given are various upscaler models.
 - **CLIP skip** - Some models perform better with different values of CLIP skip.
 - **Hypernetwork** - This can apply a hypernetwork model that can influence the generated image.
+- **Hypernetwork** - This can apply a LoRA model that can influence the generated image.
 - **Strength** - Used for init_img/init_url. Higher value = AIYA is allowed more freedom to alter the source image.
 - **Init_img** - This will take an image attachment as a starter point to generate an image. You can drag 'n' drop or upload an image file via this option.
 - **Init_url** - Same as above, but instead this takes a URL address containing an image. This option will override **Init_img**, if you're using both for some reason.
@@ -37,6 +38,7 @@ Tips provides a small glossary of information, accessible through its buttons:
 - **Models list** - This provides a list of each model configured into AIYA bot. It shows the display name that's normally shown and used, as well as the name of the model (and shorthash) associated with it.
 - **Styles list** - This provides a list of all the styles that have been configured, as well as what words they contain. Currently, there is a bug in which it does not display the negative prompts..
 - **Hypernets list** - This provides a list of each hypernetwork that has been loaded.
+- **LoRA list** - This provides a list of each LoRA that has been loaded.
 - **Embeddings list** - This lists each of the embeddings that has been loaded. It's categorized into two columns, so people know which can be used for which models (SD 1.x and SD 2.x). That said, AIYA doesn't know which models themselves are SD 1.x or SD 2.x. Bot maintainers will want to have separate Discord channels for each.
 - **About me** - A small credit to myself by linking to this repo. I try not to beat people over the head with credits.
 
