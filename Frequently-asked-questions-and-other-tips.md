@@ -1,9 +1,9 @@
 This list provides solutions to problems that you may have when hosting AIYA. I'll try to keep it updated with what I can think of.
 
-##### highres fix does nothing
+# highres fix does nothing
 AIYA uses Web UI's legacy highres fix only. To enable this, go to Web UI settings and under the compatibility section, checkmark `For hires fix, use width/height sliders to set final resolution rather than first pass`. The legacy highres fix works by generating an image at a lower resolution, then upscaling it to the user's desired resolution using half the step count.
 
-##### /identify is not showing the desired results
+# /identify is not showing the desired results
 On your Web UI, head to settings and review the interrogate options. I'll explain the settings I know about:  
 - Interrogate: num_beams for BLIP - Think about the interrogate output like a tree with many branches. It starts at the root/trunk which contains the most obvious image caption; this is 1 num_beam. Each increase in the num_beam value goes one layer further into the branches to find possibly more accurate descriptors for the caption. Experiment with this value to see feels best.
 - Interrogate: minimum description length - This controls how short your image caption can be. Setting it higher can lead to a more accurate caption, but also has the risk of duplicate words (e.g. "a cat with a bow on its head and a bow on its head")
