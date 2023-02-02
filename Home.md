@@ -8,6 +8,7 @@ This wiki is under construction...
  - [Model swapping](https://github.com/Kilvoctu/aiyabot/wiki/Model-swapping)
  - [Online services](https://github.com/Kilvoctu/aiyabot/wiki/Online-services)
  - [/settings command](https://github.com/Kilvoctu/aiyabot/wiki/settings-command)
+ - [FAQ and other tips](https://github.com/Kilvoctu/aiyabot/wiki/Frequently-asked-questions-and-other-tips)
 
 ### **Using AIYA**
  - [Slash commands](https://github.com/Kilvoctu/aiyabot/wiki/Slash-commands)
