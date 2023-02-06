@@ -34,13 +34,13 @@ This is a very simple feature. All stats does is count how many images have been
 
 ## /tips
 Tips provides a small glossary of information, accessible through its buttons:
-- **Quick tips** - This is a beginner's guide to Web UI's prompting. I wrote this a long, long time ago to help newbies get started with prompting, I've never really updated it.
-- **Models list** - This provides a list of each model configured into AIYA bot. It shows the display name that's normally shown and used, as well as the name of the model (and shorthash) associated with it.
-- **Styles list** - This provides a list of all the styles that have been configured, as well as what words they contain. Currently, there is a bug in which it does not display the negative prompts..
-- **Hypernets list** - This provides a list of each hypernetwork that has been loaded.
-- **LoRA list** - This provides a list of each LoRA that has been loaded.
-- **Embeddings list** - This lists each of the embeddings that has been loaded. It's categorized into two columns, so people know which can be used for which models (SD 1.x and SD 2.x). That said, AIYA doesn't know which models themselves are SD 1.x or SD 2.x. Bot maintainers will want to have separate Discord channels for each.
-- **About me** - A small credit to myself by linking to this repo. I try not to beat people over the head with credits.
+- **Models** - This provides a list of each model configured into AIYA bot. It shows the display name that's normally shown and used, as well as the name of the model (and shorthash) associated with it.
+- **Styles** - This provides a list of all the styles that have been configured, as well as what words they contain. Currently, there is a bug in which it does not display the negative prompts..
+- **Hypernets** - This provides a list of each hypernetwork that has been loaded.
+- **LoRAs** - This provides a list of each LoRA that has been loaded.
+- **TIs** - This lists each of the textual inversion embeddings that have been loaded. It's categorized by SD 1.x and SD 2.x embeddings, so you know which is compatible with which. That said, AIYA doesn't know which models themselves are SD 1.x or SD 2.x. Bot maintainers will want to have separate Discord channels for each.
+- **Documentation** - Provides a mini-guide on usage and a link back to here for more detailed information.
+- **Navigation buttons** - These buttons will become enabled if any lists are too big to fit on one page.
 
 ## /upscale
 This is a simple tool to upscale any existing image. You can feed it an attachment or a URL and resize the image up to 4x. Additional options are provided as follows:
