@@ -35,7 +35,8 @@ This is a very simple feature. All stats does is count how many images have been
 ## /tips
 Tips provides a small glossary of information, accessible through its buttons:
 - **Models** - This provides a list of each model configured into AIYA bot. It shows the display name that's normally shown and used, as well as the name of the model (and shorthash) associated with it.
-- **Styles** - This provides a list of all the styles that have been configured, as well as what words they contain. Currently, there is a bug in which it does not display the negative prompts..
+- **Styles** - This provides a list of all the styles that have been configured, as well as what words they contain.
+- - Styles are displayed in format: ('`prompt`', '`negative prompt`')
 - **Hypernets** - This provides a list of each hypernetwork that has been loaded.
 - **LoRAs** - This provides a list of each LoRA that has been loaded.
 - **TIs** - This lists each of the textual inversion embeddings that have been loaded. It's categorized by SD 1.x and SD 2.x embeddings, so you know which is compatible with which. That said, AIYA doesn't know which models themselves are SD 1.x or SD 2.x. Bot maintainers will want to have separate Discord channels for each.
