@@ -12,3 +12,8 @@ On your Web UI, head to settings and review the interrogate options. I'll explai
 - **Interrogate: deepbooru score threshold** - This affects the "Tags" **phrasing** option. I believe settings means the higher the value, the more confident the AI needs to be in the tag before displaying it.
 
 "Tags" showing random unrelated tags - This seems to happen if the image is too small, such as trying to identify Discord emotes. Upscaling the image first improves the tagging accuracy.
+
+## LoRAs are not populating
+The LoRAs do not yet have official API support, so I use a workaround to pull them from Web UI. It's a little inconvenient due to this. Make sure your Web UI is at least on commit [b7d2af8c7fa48d6eef7517a6fbc63a3507c638d4](https://github.com/AUTOMATIC1111/stable-diffusion-webui/commit/b7d2af8c7fa48d6eef7517a6fbc63a3507c638d4). This commit adds the LoRAs to the settings.  
+Then at Web UI settings, under Extra Networks, you should have dropdowns for the Hypernets and LoRAs. Click the 🔁 next to the dropdown list and it should refresh the list. Then click Apply settings, then Reload UI.
+Now on AIYA, you can run the /settings command, then **Refresh**. It should properly pull the list of LoRAs (and other lists).
