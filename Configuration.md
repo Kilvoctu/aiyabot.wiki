@@ -1,0 +1,31 @@
+The documentation on this page is pending PR [#101](https://github.com/Kilvoctu/aiyabot/pull/101)
+
+On first launch of AIYA, she will generate a config.toml into the resources folder. Currently, theses are the configuration settings that are available.  
+For any text values, keep them within quotation marks ""
+
+- `url` - Allows you to set a custom URL, including port. The default is "http://127.0.0.1:7860"
+- `user` - Your username if you are using `--share` and `--gradio-auth`.
+- `pass` - Your password if you are using `--share` and `--gradio-auth`.
+- `apiuser` - Your username if you are using `--api-auth`
+- `apipass` - Your password if you are using `--api-auth`
+- `save_outputs` - Whether or not to save outputs to disk. Set to "True" or "False".
+- `dir` - Allows you to set a custom folder to save images. The default is "outputs".
+- `queue_limit` - The limit of tasks a user can have waiting in queue. Keep this at least 1.
+- `max_size` - The maximum value allowed for width/height. The default is 1024. Keep this as a multiple of 64.
+
+---
+
+If you need to set some of the configuration prior to launching AIYA for the first time, for some reason, these are the supported optional arguments you can set in your .env file. They will be ported over to the config.toml when AIYA is launched.
+
+ - `URL =`
+ - `DIR =`
+ - `USER =`
+ - `PASS =`
+ - `APIUSER =`
+ - `APIPASS =`
+
+**Please note that after the config.toml is generated, the only value that is read from the .env file is the bot token.**
+
+---
+
+Note, if your AIYA and Web UI are on different machines in a local network, you may need to add `--listen` to your Web UI commandline args.
