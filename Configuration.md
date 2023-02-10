@@ -15,7 +15,7 @@ For any text values, keep them within quotation marks ""
 
 ---
 
-If you need to set some of the configuration prior to launching AIYA for the first time, for some reason, these are the supported optional arguments you can set in your .env file. They will be ported over to the config.toml when AIYA is launched.
+If you need to set some of the configuration prior to launching AIYA for the first time, these are the supported optional arguments you can set in your .env file. They will be ported over to the config.toml when AIYA is launched.
 
  - `URL =`
  - `DIR =`
