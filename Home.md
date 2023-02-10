@@ -4,7 +4,7 @@ This wiki is under construction...
 
 ### **Setup AIYA**
  - [Setting up a Discord bot](https://github.com/Kilvoctu/aiyabot/wiki/Setting-up-a-Discord-bot)
- - [.env settings](https://github.com/Kilvoctu/aiyabot/wiki/.env-Settings)
+ - [Configuration](https://github.com/Kilvoctu/aiyabot/wiki/Configuration)
  - [Model swapping](https://github.com/Kilvoctu/aiyabot/wiki/Model-swapping)
  - [Online services](https://github.com/Kilvoctu/aiyabot/wiki/Online-services)
  - [/settings command](https://github.com/Kilvoctu/aiyabot/wiki/settings-command)
