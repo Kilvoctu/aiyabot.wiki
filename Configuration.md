@@ -1,5 +1,3 @@
-The documentation on this page is pending PR [#101](https://github.com/Kilvoctu/aiyabot/pull/101)
-
 On first launch of AIYA, she will generate a config.toml into the resources folder. Currently, these are the configuration settings that are available.  
 For any text values, keep them within quotation marks ""
 
