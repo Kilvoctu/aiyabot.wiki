@@ -1,7 +1,7 @@
 On first launch of AIYA, she will generate a config.toml into the resources folder. Currently, these are the configuration settings that are available.  
 For any text values, keep them within quotation marks ""
 
-- `url` - Allows you to set a custom URL, including port. The default is "http://127.0.0.1:7860"
+- `url` - Allows you to set a custom URL, including port. The default is `"http://127.0.0.1:7860"`
 - `user` - Your username if you are using `--share` and `--gradio-auth`.
 - `pass` - Your password if you are using `--share` and `--gradio-auth`.
 - `apiuser` - Your username if you are using `--api-auth`
