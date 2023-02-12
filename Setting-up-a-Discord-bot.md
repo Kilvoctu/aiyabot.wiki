@@ -1,5 +1,7 @@
 There are many guides online that go very in-depth on setting up a Discord bot. Here, I'll just skim through the steps.
 
+### Initial set up
+
 Head to https://discord.com/developers/applications while logged into your Discord account. Next to your icon on the top right, there's the "New Application" button.  
 ![image](https://user-images.githubusercontent.com/2993060/201786825-4687be2a-7327-4b6a-94c3-c723dd237d45.png)
 
@@ -21,3 +23,14 @@ We are now done on this page, so on the left panel, click "OAuth2" then "URL Gen
 
 Under "Scope", you want to checkmark "bot" and "application.commands". Those should give the bot all the minimum requirements it needs (reading/sending messages, adding reactions) without selecting anything from "Bot Permissions".
 At the bottom, you'll get a generated URL that you can use to invite your bot to servers.
+
+### Permissions
+You may want to adjust what permissions a Discord bot has. To do so, you start by going to your server settings (you can only do this on desktop version Discord).  
+
+![image](https://user-images.githubusercontent.com/2993060/218344432-2b0edfdf-e9ee-4173-be0d-b7031b2e6472.png)
+
+Then under Apps -> Integrations, find your Discord bot and click on Manage.
+
+![image](https://user-images.githubusercontent.com/2993060/218344693-2bb1caf3-6946-4576-b33e-5e875b1465ff.png)
+
+Then on the next screen you'll have the settings to manage who has access to which commands, and what channels your Discord bot is available in.
