@@ -10,6 +10,7 @@ For any text values, keep them within quotation marks ""
 - `dir` - Allows you to set a custom folder to save images. The default is "outputs".
 - `queue_limit` - The limit of tasks a user can have waiting in queue. Keep this at least 1.
 - `max_size` - The maximum value allowed for width/height. The default is 1024. Keep this as a multiple of 64.
+- `prompt_ban_list` - AIYA won't generate if prompt has any words in the ban list. Note she'll match indiscriminately, so banning `fun`, for example, will ban anything that contains `fun`, like `funky`.
 
 ---
 
