@@ -13,6 +13,9 @@ For any text values, keep them within quotation marks ""
 - `prompt_ban_list` - AIYA won't generate if prompt has any words in the ban list. Note she'll match indiscriminately, so banning `fun`, for example, will ban anything that contains `fun`, like `funky`.
 - `prompt_ignore_list` - The words in this list will be automatically removed from the prompt silently. This has the same matching quirk as `prompt_ban_list`.
 - `prompt_neg_prefix` - The words in this list will be added to the beginning of every negative prompt. This can't be overrided by user or channel defaults.
+
+After saving config.toml with new values, for most of these you can do **/settings** command then **refresh** to apply changes. The exception is `max_size` which requires a restart.
+
 ---
 
 If you need to set some of the configuration prior to launching AIYA for the first time, these are the supported optional arguments you can set in your .env file. They will be ported over to the config.toml when AIYA is launched.
