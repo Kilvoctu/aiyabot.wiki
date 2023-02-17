@@ -11,7 +11,8 @@ For any text values, keep them within quotation marks ""
 - `queue_limit` - The limit of tasks a user can have waiting in queue. Keep this at least 1.
 - `max_size` - The maximum value allowed for width/height. The default is 1024. Keep this as a multiple of 64.
 - `prompt_ban_list` - AIYA won't generate if prompt has any words in the ban list. Note she'll match indiscriminately, so banning `fun`, for example, will ban anything that contains `fun`, like `funky`.
-
+- `prompt_ignore_list` - The words in this list will be automatically removed from the prompt silently. This has the same matching quirk as `prompt_ban_list`.
+- `prompt_neg_prefix` - The words in this list will be added to the beginning of every negative prompt. This can't be overrided by user or channel defaults.
 ---
 
 If you need to set some of the configuration prior to launching AIYA for the first time, these are the supported optional arguments you can set in your .env file. They will be ported over to the config.toml when AIYA is launched.
