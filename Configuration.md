@@ -13,7 +13,7 @@ For any text values, keep them within quotation marks ""
 - `max_size` - The maximum value allowed for width/height. The default is 1024. Keep this as a multiple of 64.
 - `prompt_ban_list` - AIYA won't generate if prompt has any words in the ban list. Note she'll match indiscriminately, so banning `fun`, for example, will ban anything that contains `fun`, like `funky`.
 - `prompt_ignore_list` - The words in this list will be automatically removed from the prompt silently. This has the same matching quirk as `prompt_ban_list`.
-- `display_ignored_words` - Whether or not ignored words are displayed to user. The default is "False"
+- `display_ignored_words` - Whether or not ignored words are displayed to user. The default is "False".
 - `prompt_neg_prefix` - The words in this list will be added to the beginning of every negative prompt. This can't be overrided by user or channel defaults.
 
 After saving config.toml with new values, for most of these you can do **/settings** command then **refresh** to apply changes. The exception is `max_size` which requires a restart.
