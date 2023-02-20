@@ -19,3 +19,6 @@ The LoRAs do not yet have official API support, so I use a workaround to pull th
 Make sure your Web UI is at least on commit [b7d2af8c7fa48d6eef7517a6fbc63a3507c638d4](https://github.com/AUTOMATIC1111/stable-diffusion-webui/commit/b7d2af8c7fa48d6eef7517a6fbc63a3507c638d4). This commit adds the LoRAs to the settings.  
 Then at Web UI settings, under Extra Networks, you should have dropdowns for the Hypernets and LoRAs. Click the 🔁 next to the dropdown list and it should refresh the list. Then click Apply settings, then Reload UI.
 Now on AIYA, you can run the /settings command, then **Refresh**. It should properly pull the list of LoRAs (and other lists).
+
+## changes to `max_size` does nothing  
+Discord is a bit resistant to sync some bot changes. If your changes are not updating in Discord, try using or opening the /draw command in a different channel. This [short video](https://streamable.com/rrmmws) demonstrates the issue and the solution.
