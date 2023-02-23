@@ -11,9 +11,11 @@ This wiki is under construction...
  - [FAQ and other tips - setup](https://github.com/Kilvoctu/aiyabot/wiki/Frequently-asked-questions-and-other-tips-(setup))
 
 ### **Using AIYA**
- - [Slash commands](https://github.com/Kilvoctu/aiyabot/wiki/Slash-commands)
+ - [/draw command](https://github.com/Kilvoctu/aiyabot/wiki/draw-command)
+ - [Other slash commands](https://github.com/Kilvoctu/aiyabot/wiki/Slash-commands)
  - [Buttons](https://github.com/Kilvoctu/aiyabot/wiki/Buttons)
  - [FAQ and other tips - usage](https://github.com/Kilvoctu/aiyabot/wiki/Frequently-asked-questions-and-other-tips-(usage))
 
 ### **Contact**
+ - [Credits](https://github.com/Kilvoctu/aiyabot/wiki/Credits)
  - [Contact](https://github.com/Kilvoctu/aiyabot/wiki/Contact)
