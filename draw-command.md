@@ -56,7 +56,7 @@ This will take an image attachment as a starter point to generate an image. You 
 Same as above, but instead this takes a URL address containing an image. This option will override **Init_img**, if you're using both for some reason.
 
 ## Batch
-Batch allows generating multiple images at once using the same parameters. This single command controls both the batch count and the batch size. Do note that the host may impose limitations on the batch count/batch size for each Discord channel.
+Batch allows generating multiple images at once using the same parameters. This single command controls both the batch count and the batch size. Do note that the host may impose limitations on the batch count/batch size for each Discord channel. Additionally, there is a Discord hard limit of 10 image attachments per message (I'll try to work around this one day).
 - Batch count - Generates images one by one. This is slower, but usually more reliable.
 - Batch size - Generates a group of images all at once. This is faster.
 
