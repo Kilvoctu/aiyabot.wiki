@@ -65,7 +65,7 @@ There are two ways to enter your batch value: manual, and automatic
 ![image](https://user-images.githubusercontent.com/2993060/220869042-81c86d93-99ab-497b-93dc-8447810e6881.png)  
 This will queue up two groups of four images, for a total of eight images.
 
-- Automatic - This is a simpler way to set the batch and is generally recommended. For automatic, you only need to input one number, your desired number of images. AIYA will then try her best to generate that many pictures using the highest batch size. Example:  
+- Automatic - This is a simpler way to set the batch and is generally recommended. For automatic, you only need to input one number: your desired number of images. AIYA will then try her best to generate that many pictures using the highest batch size. Example:  
 ![image](https://user-images.githubusercontent.com/2993060/220870627-9ac0c57a-8df6-474f-84be-82307975afe5.png)  
 In this example, the channel has a batch count limit of `6` and a batch size limit of `3`. Let's see how she divides my request:  
 ![image](https://user-images.githubusercontent.com/2993060/220871854-1fce82ff-fd4c-4269-b4c5-afdee1503aaa.png) Wowee  
