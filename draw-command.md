@@ -61,7 +61,7 @@ Batch allows generating multiple images at once using the same parameters. This 
 - Batch size - Generates a group of images all at once. This is faster.
 
 There are two ways to enter your batch value: manual, and automatic
-- Manual - To enter your value manually, you input the amount for both batch size and batch count in the field; the batch format is `count,size` (you may also use a `.` as a separator). Example:  
+- Manual - To enter your batch manually, you input the amount for both batch size and batch count in the field; the batch format is `count,size` (you may also use a `.` as a separator). Example:  
 ![image](https://user-images.githubusercontent.com/2993060/220869042-81c86d93-99ab-497b-93dc-8447810e6881.png)  
 This will queue up two groups of four images, for a total of eight images.
 
