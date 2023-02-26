@@ -8,8 +8,7 @@ This command is used for captioning an image. You can provide an image attachmen
 There are two options for **phrasing**.
 - **Normal** - This uses the CLIP model and will create a standard caption.
 - **Tags** - This uses the deepdanbooru and will give you a description as tags. This could be helpful create prompts on anime-centric models.
-
-You also have the **read_info** option. If you select this option, AIYA will not generate a caption for your image (**phrasing** is ignored). Instead, she will try to pull the metadata from the image. This option could be useful if you need to know what parameters were used to generate an image.
+- **Metadata** - If you select this option, AIYA will try to pull the metadata from the image. This could be useful if you need to know what parameters were used to generate an image.
 
 ## /stats
 This is a very simple feature. All stats does is count how many images have been generated through /draw. It was the very first extra feature I added! Other stats could be added, but I don't know what would be interesting to have.
