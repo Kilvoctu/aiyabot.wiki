@@ -1,4 +1,4 @@
-AIYA and this repo is maintained by just me.  
+AIYA and this repo is maintained by just me. I'm not a programmer, and I started the aiyabot project with no Python knowledge.  
 Feedback is preferred in this repo, but I'm also on Discord as Kilvoctu#1238 and can be found in:  
 [![Discord Server](https://discordapp.com/api/guilds/930499730843250783/widget.png?style=banner2)](https://discord.gg/Sx6Spmsgx7)  
 _(Note: I'm not affiliated with Project AI team; that's simply where you could find me (just @ me))_  
