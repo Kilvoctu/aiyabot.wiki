@@ -13,6 +13,7 @@ This wiki is under construction...
 ### **Using AIYA**
  - [/draw command](https://github.com/Kilvoctu/aiyabot/wiki/draw-command)
  - [Other slash commands](https://github.com/Kilvoctu/aiyabot/wiki/Slash-commands)
+ - [Context menu commands](https://github.com/Kilvoctu/aiyabot/wiki/Context-menu-commands)
  - [Buttons](https://github.com/Kilvoctu/aiyabot/wiki/Buttons)
  - [FAQ and other tips - usage](https://github.com/Kilvoctu/aiyabot/wiki/Frequently-asked-questions-and-other-tips-(usage))
 
