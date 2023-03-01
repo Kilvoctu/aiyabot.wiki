@@ -14,7 +14,7 @@ There are two options for **phrasing**.
 This is a very simple feature. All stats does is count how many images have been generated through /draw. It was the very first extra feature I added! Other stats could be added, but I don't know what would be interesting to have.
 
 ## /info
-Tips provides a small glossary of information, accessible through its buttons:
+Provides a small glossary of information, accessible through its buttons:
 - **Models** - This provides a list of each model configured into AIYA bot. It shows the display name that's normally shown and used, as well as the name of the model (and shorthash) associated with it.
 - **Styles** - This provides a list of all the styles that have been configured, as well as what words they contain.
 - - Styles are displayed in format: ('`prompt`', '`negative prompt`')
