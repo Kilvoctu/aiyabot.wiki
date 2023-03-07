@@ -1,4 +1,7 @@
-Currently these appear on the output of each /draw command and lets you perform various things after. Here is a summary:
+Currently these appear on the output of each /draw command and lets you perform various things after.  
+Due to limitations, when drawing more than one image per /draw command, buttons only appear on the last image. To interact with the other images, please use the [context menu](https://github.com/Kilvoctu/aiyabot/wiki/Context-menu-commands).
+
+Here is a summary of the buttons:
 
 🖋️
 ---
