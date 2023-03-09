@@ -5,7 +5,7 @@ This command checks the message for any images compatible with Stable Diffusion.
 ![image](https://user-images.githubusercontent.com/2993060/222271255-a3d69ce5-d29f-4027-bc4d-a25c5da926de.png)  
 You will also get a **Command for copying** to try to generate the image again. **Get Image Info** isn't perfect, so the copy command may be missing information that would cause the output to be different from the image.
 
-## Quick 2x Upscale
+## Quick Upscale
 This command provides a quick way to upscale images without needing to use the slash command. If there are multiple images in a message, only the first is selected.  
-![image](https://user-images.githubusercontent.com/2993060/223385287-ac1d6377-af71-4668-b1f7-256998f3beb4.png)  
-There are no options to choose. AIYA will simply double the size of the image using the channel's default upscaler (or a general default if none is set).
+![image](https://user-images.githubusercontent.com/2993060/224181050-46cbf7a9-2433-4df2-8493-a14210411c18.png)  
+There are no options to choose. The resize amount is set by the host, and the upscaler is the channel's default upscaler (or a general default if none is set).
