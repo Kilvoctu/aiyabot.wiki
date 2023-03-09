@@ -1,11 +1,13 @@
 This list provides solutions to problems that you may have when using AIYA. I'll try to keep it updated with what I can think of.
 
-## how do I add multiple hypernets/LoRAs
-I've not yet found a way to reasonably implement this into AIYA, but these "extra networks" can be manually added to a prompt using the special syntax for each. Here's the format:  
+## how do I add multiple extra networks (hypernets/LoRAs)
+I've not yet found a way to reasonably implement this into AIYA, but these can be manually added to a prompt using the special syntax for each. Here's the format:  
 - `<hypernet:name:multiplier>`
 - `<lora:name:multiplier>`   
 
-The names can be found by referencing /info command, where each hypernet and LoRA (and more) are listed.  
+Alternatively, you can stack them over time by adding via the [/draw command](https://github.com/Kilvoctu/aiyabot/wiki/draw-command#extra-net), then on your output image select the [📋 button](https://github.com/Kilvoctu/aiyabot/wiki/Buttons#-1) or use [context menu](https://github.com/Kilvoctu/aiyabot/wiki/Context-menu-commands#get-image-info). The **Command for copying** will include the extra network already in the prompt. You can use that and use /draw again to add another extra network.
+
+The network names can be found by referencing /info command, where each hypernet and LoRA (and more) are listed.  
 The multiplier is a value from 0.0 to 1.0, which determines how much effect the networks have on the model, where 1.0 is the maximum effect.
 
 ## I generated more than one image with /draw. Why does only the last image have buttons?
