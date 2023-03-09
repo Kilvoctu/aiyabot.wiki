@@ -42,11 +42,15 @@ When creating high-resolution images, sometimes undesired results appear (like d
 ## CLIP skip
 Some models perform better with different values of CLIP skip.
 
-## Hypernetwork
-This can apply a hypernetwork model that can influence the generated image.
+## Extra net
+This can apply a hypernetwork or a LoRA model that can influence the generated image.  
+The model's multiplier is defaulted to 0.85. To set a multiplier manually, select your desired extra net, then afterward add `:#` to the field where # is your desired multiplier. For example, I have this extra net:  
+![image](https://user-images.githubusercontent.com/2993060/224171613-f60031f1-43f2-4d3a-875d-82717032d740.png)  
+To make the multiplier `1`, I'll go back in and edit the field like so:  
+![image](https://user-images.githubusercontent.com/2993060/224171728-fe4d59a0-ae66-40c7-bd66-986612d5ab58.png)  
+AIYA will say no options match my search, but it's okay. The extra net and multiplier gets reformatted on the backend. Try to keep the # between 0.0 and 1.0 (though over 1.0 should work). If any bad values are entered, such as letters, it will be defaulted to 0.85.  
 
-## LoRA
-This can apply a LoRA model that can influence the generated image.
+To find out what extra nets are available, run the [/info command](https://github.com/Kilvoctu/aiyabot/wiki/Slash-commands#info) and check out **Hypernets** and **LoRAs**; these are combined into extra nets.
 
 ## Strength
 Used for init_img/init_url. Higher value = AIYA is allowed more freedom to alter the source image.
