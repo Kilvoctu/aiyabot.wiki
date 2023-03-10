@@ -6,15 +6,16 @@ For any text values, keep them within quotation marks ""
 - `pass` - Your password if you are using `--share` and `--gradio-auth`.
 - `apiuser` - Your username if you are using `--api-auth`
 - `apipass` - Your password if you are using `--api-auth`
-- `save_outputs` - Whether or not to save outputs to disk. Set to "True" or "False".
-- `save_metadata` - Whether or not to include parameter info into images. Set to "True" or "False".
-- `dir` - Allows you to set a custom folder to save images. The default is "outputs".
-- `queue_limit` - The limit of tasks a user can have waiting in queue. Keep this at least 1.
-- `max_size` - The maximum value allowed for width/height. The default is 1024. Keep this as a multiple of 64.
-- `quick_upscale_resize` - The resize amount when using context menu Quick Upscale. The default is 2.0. Try to keep this between 1.0 - 4.0.
+- `save_outputs` - Whether or not to save outputs to disk. Set to `"True"` or `"False"`.
+- `save_metadata` - Whether or not to include parameter info into images. Set to `"True"` or `"False"`.
+- `dir` - Allows you to set a custom folder to save images. The default is `"outputs"`.
+- `queue_limit` - The limit of tasks a user can have waiting in queue. Keep this at least `1`.
+- `batch_buttons` - Whether or not buttons keep generating in batches. Set to `"True"` (continue making batches) or `"False"` (make only one).
+- `max_size` - The maximum value allowed for width/height. The default is `1024`. Keep this as a multiple of `64`.
+- `quick_upscale_resize` - The resize amount when using context menu Quick Upscale. The default is `2.0`. Try to keep this between `1.0` - `4.0`.
 - `prompt_ban_list` - AIYA won't generate if prompt has any words in the ban list. Note she'll match indiscriminately, so banning `fun`, for example, will ban anything that contains `fun`, like `funky`.
 - `prompt_ignore_list` - The words in this list will be automatically removed from the prompt silently. This has the same matching quirk as `prompt_ban_list`.
-- `display_ignored_words` - Whether or not ignored words are displayed to user. The default is "False".
+- `display_ignored_words` - Whether or not ignored words are displayed to user. The default is `"False`".
 - `negative_prompt_prefix` - The words in this list will be added to the beginning of every negative prompt. This can't be overrided by user or channel defaults.
 - `the fallback channel defaults for AIYA if nothing is set` - The section underneath this comment has a bunch of parameters. When using AIYA in a brand new channel, a file is generated for that channel containing generic defaults until host adjusts them using [/settings command](https://github.com/Kilvoctu/aiyabot/wiki/settings-command). The generic defaults can be changed in this section. 
 
