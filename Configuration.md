@@ -15,6 +15,7 @@ For any text values, keep them within quotation marks ""
 - `prompt_ignore_list` - The words in this list will be automatically removed from the prompt silently. This has the same matching quirk as `prompt_ban_list`.
 - `display_ignored_words` - Whether or not ignored words are displayed to user. The default is "False".
 - `negative_prompt_prefix` - The words in this list will be added to the beginning of every negative prompt. This can't be overrided by user or channel defaults.
+- `the fallback channel defaults for AIYA if nothing is set` - The section underneath this comment has a bunch of parameters. When using AIYA in a brand new channel, a file is generated for that channel containing generic defaults until host adjusts them using [/settings command](https://github.com/Kilvoctu/aiyabot/wiki/settings-command). The generic defaults can be changed in this section. 
 
 After saving config.toml with new values, for most of these you can do **/settings** command then **refresh** to apply changes. The exception is `max_size` which requires a restart.
 
