@@ -23,3 +23,6 @@ Now on AIYA, you can run the /settings command, then **Refresh**. It should prop
 ## changes to `max_size` does nothing  
 Discord is a bit resistant to sync some bot changes. If your changes are not updating in Discord, try using or opening the /draw command in a different channel. This [short video](https://streamable.com/rrmmws) demonstrates the issue and the solution.  
 This solution generally works for any time slash command stuff is not updating.
+
+## I don't understand the `batch` format
+The batch field is a single value that controls both the batch count and batch size. It is explained more thoroughly here in the [/draw command documentation](https://github.com/Kilvoctu/aiyabot/wiki/draw-command#batch).
