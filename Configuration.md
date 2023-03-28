@@ -11,6 +11,7 @@ For any text values, keep them within quotation marks ""
 - `dir` - Allows you to set a custom folder to save images. The default is `"outputs"`.
 - `queue_limit` - The limit of tasks a user can have waiting in queue. Keep this at least `1`.
 - `batch_buttons` - Whether or not buttons keep generating in batches. Set to `"True"` (continue making batches) or `"False"` (make only one).
+- `restrict_buttons` - Whether or not buttons are restricted to the user who requested the image. Set to "True" or "False".
 - `max_size` - The maximum value allowed for width/height. The default is `1024`. Keep this as a multiple of `64`.
 - `quick_upscale_resize` - The resize amount when using context menu Quick Upscale. The default is `2.0`. Try to keep this between `1.0` - `4.0`.
 - `prompt_ban_list` - AIYA won't generate if prompt has any words in the ban list. Note she'll match indiscriminately, so banning `fun`, for example, will ban anything that contains `fun`, like `funky`.
