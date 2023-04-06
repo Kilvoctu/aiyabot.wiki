@@ -26,3 +26,8 @@ This solution generally works for any time slash command stuff is not updating.
 
 ## I don't understand the `batch` format
 The batch field is a single value that controls both the batch count and batch size. It is explained more thoroughly here in the [/draw command documentation](https://github.com/Kilvoctu/aiyabot/wiki/draw-command#batch).
+
+## The 📋 and other PNG info related commands are not working
+Near the end of March 2023, Discord made a change in which all images (and probably other file formats) have their metadata removed. As clipboard 📋 functions rely on said metadata, this change broke the function.  
+
+Github user ashen-sensored developed a neat workaround, and I have made AIYA compatible with it. However, you will need to install their script into your Web UI: https://github.com/ashen-sensored/sd_webui_stealth_pnginfo
