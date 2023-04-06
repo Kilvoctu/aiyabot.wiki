@@ -30,4 +30,4 @@ The batch field is a single value that controls both the batch count and batch s
 ## The 📋 and other PNG info related commands are not working
 Near the end of March 2023, Discord made a change in which all images (and probably other file formats) have their metadata removed. As 📋 functions rely on said metadata, this change broke the function.  
 
-Github user ashen-sensored developed a neat workaround, and I have made AIYA compatible with it. However, you will need to install their script into your Web UI: https://github.com/ashen-sensored/sd_webui_stealth_pnginfo
+Github user ashen-sensored developed a neat workaround, and I have made AIYA compatible with it. However, you will need to install their script into your Web UI: https://github.com/ashen-sensored/sd_webui_stealth_pnginfo. This script ensures that the Web UI is able to interpret the "stealth png info".
