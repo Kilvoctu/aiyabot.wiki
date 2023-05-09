@@ -14,7 +14,16 @@ There are two options for **phrasing**.
 This is a very simple feature. All stats does is count how many images have been generated through /draw. It was the very first extra feature I added! Other stats could be added, but I don't know what would be interesting to have.
 
 ## /info
-Provides a small glossary of information, accessible through its buttons:
+This has two functions, one for getting batch images and the other to view the documentation.
+#### Batch images
+When generating a batch of images, you will get a Batch ID and Image IDs, sort of like this:  
+![image](https://github.com/Kilvoctu/aiyabot/assets/2993060/def9d825-0e38-48d1-b22c-03bd59e51036)  
+To retrieve an image manually via **/info**, run the command and select both the **batch_id** and **image_id** options, then put the respective IDs into them.  
+![image](https://github.com/Kilvoctu/aiyabot/assets/2993060/cc8be5b3-4668-4687-9e5e-05abd50656d8)  
+As seen in the tooltip, it is possible to do more than one image ID.
+
+#### Documentation
+Provides a small glossary of information, accessible through its buttons. To access the documentation, just do **/info** by itself without passing any options.  
 - **Models** - This provides a list of each model configured into AIYA bot. It shows the display name that's normally shown and used, as well as the name of the model (and shorthash) associated with it.
 - **Styles** - This provides a list of all the styles that have been configured, as well as what words they contain.
 - - Styles are displayed in format: ('`prompt`', '`negative prompt`')
