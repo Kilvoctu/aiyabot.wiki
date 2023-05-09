@@ -15,11 +15,12 @@ This is a very simple feature. All stats does is count how many images have been
 
 ## /info
 This has two functions, one for getting batch images and the other to view the documentation.
+
 #### Batch images
 When generating a batch of images, you will get a Batch ID and Image IDs, sort of like this:  
-![image](https://github.com/Kilvoctu/aiyabot/assets/2993060/def9d825-0e38-48d1-b22c-03bd59e51036)  
+![image](https://github.com/Kilvoctu/aiyabot/assets/2993060/0c4280ec-9e05-46a2-b794-38ff6ec1cffc)  
 To retrieve an image manually via **/info**, run the command and select both the **batch_id** and **image_id** options, then put the respective IDs into them.  
-![image](https://github.com/Kilvoctu/aiyabot/assets/2993060/cc8be5b3-4668-4687-9e5e-05abd50656d8)  
+![image](https://github.com/Kilvoctu/aiyabot/assets/2993060/01e2b94e-d8a2-4557-b9d8-27f4d849b784)  
 As seen in the tooltip, it is possible to do more than one image ID.
 
 #### Documentation
