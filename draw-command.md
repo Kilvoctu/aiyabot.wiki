@@ -64,7 +64,7 @@ Same as above, but instead this takes a URL address containing an image. This op
 
 ## Batch
 Batch allows generating multiple images at once using the same parameters. This single command controls both the batch count and the batch size. Do note that the host may impose limitations on the batch count/batch size for each Discord channel.  
-Also, due to limitations, when drawing more than one image per /draw command, buttons only appear on the last image. To interact with the other images, please use the [context menu](https://github.com/Kilvoctu/aiyabot/wiki/Context-menu-commands).
+#### Inputting Batch
 - Batch count - Generates images one by one. This is slower, but usually more reliable.
 - Batch size - Generates a group of images all at once. This is faster.
 
@@ -80,3 +80,8 @@ In this example, the channel has a batch count limit of `6` and a batch size lim
 The algorithm is not perfect, however. Now what if I ask for `7` images:  
 ![image](https://user-images.githubusercontent.com/2993060/220872603-3589a74d-d487-4b67-a5fe-85c3bb256996.png)  
 The result is less than ideal (though with this example's limits there is no way to make a batch of `7`, anyway).
+#### Batch output  
+When doing your batch of images, you'll get them in a pre-formatted grid. The reason for this is to avoid how Discord cuts off parts of the image when it does grids. The row of buttons are limited in their scope in that they only know about the overall generation request, not any specific image in the output. To interact with a specific image there are dropdown menus:  
+![image](https://github.com/Kilvoctu/aiyabot/assets/2993060/8ab27dcb-4f03-4f13-b259-6d787ae343eb)  
+This will allow you to grab or upscale an image or set of images from the grid. To use the dropdown menu, open it and select each image number you want. Then when you're done, close the menu and AIYA will perform the request.  
+For grabbing batch images after the fact, please refer to the [**/info** command](https://github.com/Kilvoctu/aiyabot/wiki/Slash-commands#batch-images).
