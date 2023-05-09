@@ -1,5 +1,8 @@
 Context menus are an additional way to perform certain commands. To access the context menu, right-click (or tap and hold on mobile) any message in Discord. Then in the menu pop-up, select Apps and the commands are located there.
 
+## Download Batch
+Use this command on outputs when the **batch** is more than 1. AIYA will quickly give you each image in the batch as an attachment. Do not use it on any other messages, as AIYA will simply not reply.
+
 ## Get Image Info
 This command checks the message for any images compatible with Stable Diffusion. If it's successful then AIYA will try grab whichever information she can from the image and display in an embed. Here is an example:  
 ![image](https://user-images.githubusercontent.com/2993060/222271255-a3d69ce5-d29f-4027-bc4d-a25c5da926de.png)  
