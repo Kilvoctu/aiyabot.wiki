@@ -3,6 +3,9 @@ AIYA is a slash command bot. Here's the available list of commands and informati
 ## /draw
 Check out the [main wiki article for /draw.](https://github.com/Kilvoctu/aiyabot/wiki/draw-command)
 
+## /generate
+This command will create a sample prompt based on a word or few words that you provide.
+
 ## /identify
 This command is used for captioning an image. You can provide an image attachment or URL, and AIYA will generate a caption.
 There are two options for **phrasing**.
