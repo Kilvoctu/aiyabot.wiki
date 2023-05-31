@@ -38,3 +38,12 @@ If you need to set some of the configuration prior to launching AIYA for the fir
 ---
 
 Note, if your AIYA and Web UI are on different machines in a local network, you may need to add `--listen` to your Web UI commandline args.
+
+## files for /generate
+On launch, AIYA will need some additional files to perform the **/generate** command. These files will be downloaded automatically, but if you would like to pre-download them, you can do by getting these from https://huggingface.co/Gustavosta/MagicPrompt-Stable-Diffusion/tree/main :  
+- config.json  
+- merges.txt  
+- pytorch_model.bin  
+- vocab.json  
+
+After downloading these files, create a folder named `MagicPrompt-SD` inside the `core` folder, and drop the files in there.
