@@ -8,6 +8,10 @@ AIYA only exists thanks to these awesome people:
   - https://github.com/harubaru/waifu-diffusion
   - https://github.com/harubaru/discord-stable-diffusion
 
+#### Others
+These are some external repos used by AIYA:  
+- https://huggingface.co/Gustavosta/MagicPrompt-Stable-Diffusion
+
 #### Great Contributors
 These people played a large role in AIYA's development in some way:
 - solareon, for developing a more sensible way to display and interact with batches of images.
